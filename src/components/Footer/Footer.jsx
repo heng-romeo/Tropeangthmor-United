@@ -59,7 +59,6 @@ function Footer() {
 
             <a href="#" aria-label="Instagram">◎</a>
 
-            <a href="#" aria-label="YouTube">▶</a>
 
             <a href="#" aria-label="TikTok">♪</a>
 
