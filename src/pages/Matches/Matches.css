@@ -1,0 +1,664 @@
+
+/* =========================================
+   TPT UNITED - MATCHES PAGE
+========================================= */
+
+.matches-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #0b0a08;
+  color: #f5f5f5;
+  overflow: hidden;
+}
+
+.matches-page *,
+.matches-page *::before,
+.matches-page *::after {
+  box-sizing: border-box;
+}
+
+.matches-container {
+  width: min(1440px, 90%);
+  margin: 0 auto;
+}
+
+/* =========================================
+   FIXTURES SECTION
+========================================= */
+
+.fixtures-section {
+  padding: 80px 0 100px;
+  background: #0b0a08;
+}
+
+/* SECTION HEADING */
+
+.fixtures-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.section-label {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: #e8a931;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+}
+
+.fixtures-heading h2 {
+  margin: 0;
+  color: #f5f5f5;
+  font-size: clamp(28px, 4vw, 44px);
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.fixtures-heading h2 span {
+  color: #e8a931;
+}
+
+/* MATCH TOTAL */
+
+.fixtures-total {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 20px;
+  border: 1px solid rgba(232, 169, 49, 0.3);
+  color: #aaa69e;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.fixtures-total strong {
+  color: #e8a931;
+  font-size: 22px;
+}
+
+/* =========================================
+   FIXTURE GRID
+========================================= */
+
+.fixtures-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+}
+
+/* =========================================
+   MATCH CARD
+========================================= */
+
+.fixture-card {
+  min-width: 0;
+  padding: 40px;
+  background: #14130f;
+  border: 1px solid #39352b;
+  border-radius: 20px;
+
+  transition:
+    border-color 0.3s ease,
+    transform 0.3s ease,
+    background 0.3s ease;
+}
+
+.fixture-card:hover {
+  border-color: #e8a931;
+  background: #19170f;
+  transform: translateY(-5px);
+}
+
+/* CARD HEADER */
+
+.fixture-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #38352c;
+}
+
+.fixture-category {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #e8a931;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.category-dot {
+  width: 9px;
+  height: 9px;
+  flex-shrink: 0;
+  background: #e8a931;
+  border-radius: 50%;
+  box-shadow: 0 0 12px rgba(232, 169, 49, 0.5);
+}
+
+.fixture-status {
+  padding: 11px 17px;
+  border: 1px solid #4b473a;
+  border-radius: 7px;
+  color: #aaa69e;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* =========================================
+   MATCH DATE
+========================================= */
+
+.fixture-date {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 35px 0;
+  border-bottom: 1px solid #38352c;
+}
+
+.date-number {
+  color: #e8a931;
+  font-size: 76px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -4px;
+}
+
+.date-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.date-details strong {
+  color: #e8a931;
+  font-size: 20px;
+}
+
+.date-details span {
+  color: #aaa69e;
+  font-size: 14px;
+}
+
+.date-decoration {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  margin-left: auto;
+  color: #e8a931;
+  background: rgba(232, 169, 49, 0.08);
+  border: 1px solid rgba(232, 169, 49, 0.3);
+  border-radius: 12px;
+}
+
+/* =========================================
+   TEAMS
+========================================= */
+
+.fixture-teams {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 65px minmax(0, 1fr);
+  align-items: center;
+  padding: 35px 0;
+  border-bottom: 1px solid #38352c;
+}
+
+.fixture-team {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* =========================================
+   TEAM LOGO - CIRCULAR
+========================================= */
+
+.fixture-logo {
+  width: 145px;
+  height: 145px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 50%;
+}
+
+/* HOME TEAM LOGO */
+
+.home-logo {
+  background: transparent;
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+
+/* IMPORTANT:
+   Crop the square logo into a perfect circle.
+*/
+
+.home-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+}
+
+/* AWAY TEAM LOGO */
+
+.away-logo {
+  color: #d5d5d5;
+  background: rgba(180, 180, 180, 0.12);
+  border: 1px solid #55534c;
+  border-radius: 50%;
+}
+
+/* TEAM NAME */
+
+.fixture-team h3 {
+  max-width: 100%;
+  margin: 0 0 10px;
+  color: #f5f5f5;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.team-label {
+  color: #77746d;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* =========================================
+   VS
+========================================= */
+
+.fixture-vs {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.fixture-vs span {
+  color: #e8a931;
+  font-size: 25px;
+  font-weight: 900;
+}
+
+.vs-line {
+  width: 1px;
+  height: 55px;
+  background: #504630;
+}
+
+/* =========================================
+   MATCH INFORMATION
+========================================= */
+
+.fixture-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding-top: 30px;
+}
+
+.fixture-info {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.fixture-info-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: #aaa69e;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.fixture-info-item svg {
+  flex-shrink: 0;
+  color: #e8a931;
+}
+
+/* MATCH NUMBER */
+
+.fixture-number {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.fixture-number span {
+  color: #77746d;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.fixture-number strong {
+  color: #e8a931;
+  font-size: 34px;
+  font-weight: 800;
+}
+
+/* =========================================
+   BOTTOM BANNER
+========================================= */
+
+.matches-banner {
+  padding: 70px 0;
+  background: #14130f;
+  border-top: 1px solid rgba(232, 169, 49, 0.3);
+  border-bottom: 1px solid rgba(232, 169, 49, 0.3);
+}
+
+.banner-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.banner-content > div > span {
+  color: #e8a931;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.banner-content h2 {
+  margin: 15px 0 0;
+  font-size: clamp(26px, 4vw, 42px);
+  font-weight: 800;
+}
+
+.banner-content h2 strong {
+  color: #e8a931;
+}
+
+.matches-banner-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 17px 25px;
+  color: #0b0a08;
+  background: #e8a931;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  border-radius: 5px;
+
+  transition: all 0.3s ease;
+}
+
+.matches-banner-link:hover {
+  background: #f5c15b;
+  transform: translateY(-3px);
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+
+  .matches-container {
+    width: 92%;
+  }
+
+  .fixtures-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .fixture-card {
+    padding: 30px;
+  }
+
+  .fixture-logo {
+    width: 125px;
+    height: 125px;
+  }
+
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .matches-container {
+    width: 90%;
+  }
+
+  .fixtures-section {
+    padding: 55px 0 65px;
+  }
+
+  .fixtures-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    margin-bottom: 25px;
+  }
+
+  .fixtures-total {
+    padding: 10px 15px;
+  }
+
+  .fixture-card {
+    padding: 20px;
+    border-radius: 13px;
+  }
+
+  .fixture-header {
+    padding-bottom: 18px;
+  }
+
+  .fixture-category {
+    font-size: 11px;
+    letter-spacing: 1px;
+  }
+
+  .fixture-status {
+    padding: 9px 10px;
+    font-size: 9px;
+  }
+
+  .fixture-date {
+    padding: 25px 0;
+    gap: 13px;
+  }
+
+  .date-number {
+    font-size: 58px;
+  }
+
+  .date-details strong {
+    font-size: 17px;
+  }
+
+  .date-decoration {
+    width: 45px;
+    height: 45px;
+  }
+
+  .fixture-teams {
+    grid-template-columns: minmax(0, 1fr) 40px minmax(0, 1fr);
+    padding: 25px 0;
+  }
+
+  .fixture-logo {
+    width: 90px;
+    height: 90px;
+    margin-bottom: 13px;
+  }
+
+  .fixture-team h3 {
+    font-size: 12px;
+  }
+
+  .team-label {
+    font-size: 9px;
+  }
+
+  .fixture-vs span {
+    font-size: 19px;
+  }
+
+  .vs-line {
+    height: 35px;
+  }
+
+  .fixture-footer {
+    align-items: flex-start;
+    gap: 10px;
+    padding-top: 22px;
+  }
+
+  .fixture-info {
+    gap: 14px;
+  }
+
+  .fixture-info-item {
+    gap: 9px;
+    font-size: 12px;
+  }
+
+  .fixture-info-item svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .fixture-number strong {
+    font-size: 25px;
+  }
+
+  .fixture-number span {
+    font-size: 8px;
+  }
+
+  .matches-banner {
+    padding: 50px 0;
+  }
+
+  .banner-content {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+  .fixture-card {
+    padding: 15px;
+  }
+
+  .fixture-logo {
+    width: 75px;
+    height: 75px;
+  }
+
+  .fixture-info-item {
+    font-size: 11px;
+  }
+
+  .fixture-number {
+    display: none;
+  }
+
+}
+
+/* =========================================
+   MATCHES HERO
+========================================= */
+
+.matches-hero {
+  position: relative;
+  padding: 75px 0 65px;
+  background: #0b0a08;
+  border-bottom: 1px solid rgba(232, 169, 49, 0.2);
+}
+
+.matches-hero .matches-container {
+  width: min(1440px, 90%);
+  margin: 0 auto;
+}
+
+.matches-eyebrow {
+  display: inline-block;
+  margin-bottom: 22px;
+  color: #e8a931;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+}
+
+.matches-hero h1 {
+  margin: 0 0 18px;
+  color: #f5f5f5;
+  font-size: clamp(38px, 5vw, 64px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -2px;
+}
+
+.matches-hero h1 span {
+  color: #e8a931;
+}
+
+.matches-hero p {
+  max-width: 600px;
+  margin: 0;
+  color: #aaa69e;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .matches-hero {
+    padding: 50px 0 45px;
+  }
+
+  .matches-hero h1 {
+    font-size: 38px;
+  }
+
+  .matches-hero p {
+    font-size: 14px;
+  }
+}

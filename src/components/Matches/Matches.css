@@ -1,0 +1,139 @@
+
+.matches-section {
+  background: #0a0907;
+  padding: 100px 4%;
+  color: #f5f1e8;
+}
+
+.matches-container {
+  max-width: 1250px;
+  margin: auto;
+}
+
+.matches-heading {
+  margin-bottom: 45px;
+}
+
+.section-label {
+  color: #d99a32;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.matches-heading h2 {
+  font-size: clamp(32px, 5vw, 52px);
+  margin: 15px 0;
+  font-weight: 900;
+}
+
+.matches-heading h2 span {
+  color: #d99a32;
+}
+
+.matches-heading p {
+  color: #aaa58f;
+  font-size: 15px;
+}
+
+.matches-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.match-card {
+  display: grid;
+  grid-template-columns: 150px 1fr 160px;
+  align-items: center;
+  gap: 25px;
+  padding: 28px;
+  background: #11100d;
+  border: 1px solid #302718;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.match-card:hover {
+  border-color: #d99a32;
+  transform: translateY(-3px);
+}
+
+.match-date {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.match-date span {
+  color: #d99a32;
+  font-weight: 800;
+}
+
+.match-date small,
+.match-info small {
+  color: #aaa58f;
+}
+
+.match-teams {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+}
+
+.match-team strong {
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.match-vs {
+  color: #d99a32;
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.match-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: right;
+}
+
+.match-info span {
+  color: #d99a32;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.match-info small {
+  font-size: 11px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 767px) {
+  .matches-section {
+    padding: 65px 20px;
+  }
+
+  .match-card {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 22px;
+  }
+
+  .match-teams {
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .match-team strong {
+    font-size: 13px;
+  }
+
+  .match-info {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+}

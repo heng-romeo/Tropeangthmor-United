@@ -1,0 +1,519 @@
+
+/* =====================================
+   ABOUT PAGE - TPT UNITED
+===================================== */
+
+.about-page {
+  --gold: #e5a32e;
+  --black: #0b0a08;
+  --card: #15130f;
+  --white: #f5f5f5;
+  --gray: #aaa9a5;
+
+  width: 100%;
+  background: var(--black);
+  color: var(--white);
+  overflow: hidden;
+}
+
+.about-container {
+  width: min(1200px, calc(100% - 60px));
+  margin: 0 auto;
+}
+
+.about-label {
+  display: inline-block;
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 22px;
+}
+
+/* =====================================
+   HERO
+===================================== */
+
+.about-hero {
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  padding: 80px 0;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.94),
+      rgba(0, 0, 0, 0.55)
+    ),
+    url("/images/team/team-01.jpg") center 40% / cover no-repeat;
+  border-bottom: 2px solid var(--gold);
+}
+
+.about-hero h1 {
+  font-size: clamp(42px, 7vw, 78px);
+  line-height: 1.05;
+  font-weight: 800;
+  margin: 0 0 25px;
+}
+
+.about-hero h1 span,
+.about-section h2 span,
+.about-cta h2 span {
+  color: var(--gold);
+}
+
+.about-hero p {
+  color: #d0d0d0;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 35px;
+}
+
+.about-hero-info {
+  display: flex;
+  gap: 35px;
+  flex-wrap: wrap;
+}
+
+.about-hero-info span {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: var(--gold);
+}
+
+/* =====================================
+   GENERAL SECTION
+===================================== */
+
+.about-section {
+  padding: 100px 0;
+}
+
+.about-dark-section {
+  background: #100f0c;
+}
+
+.section-heading {
+  max-width: 650px;
+  margin-bottom: 45px;
+}
+
+.section-heading h2 {
+  font-size: clamp(30px, 4vw, 44px);
+  margin: 0 0 15px;
+}
+
+.section-heading p {
+  color: var(--gray);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* =====================================
+   STORY
+===================================== */
+
+.story-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 65px;
+  align-items: center;
+}
+
+.story-image {
+  width: 100%;
+  height: 470px;
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid #40341e;
+}
+
+.story-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.story-content h2 {
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.15;
+  margin: 0 0 25px;
+}
+
+.story-content h2 span {
+  color: var(--gold);
+}
+
+.story-content > p {
+  color: var(--gray);
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+
+.story-highlight {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 30px 0;
+  color: var(--gold);
+}
+
+.story-highlight div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.story-highlight strong {
+  font-size: 13px;
+}
+
+.story-highlight span {
+  font-size: 11px;
+  color: var(--gray);
+  letter-spacing: 1px;
+}
+
+/* BUTTON */
+
+.about-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 14px 23px;
+  background: var(--gold);
+  color: #111;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  border-radius: 5px;
+  transition: 0.3s ease;
+}
+
+.about-button:hover {
+  background: #f2b94c;
+  transform: translateY(-3px);
+}
+
+/* =====================================
+   MISSION & VISION
+===================================== */
+
+.purpose-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.purpose-card {
+  background: var(--card);
+  padding: 35px;
+  border: 1px solid #39301f;
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+.purpose-card:hover,
+.value-card:hover {
+  border-color: var(--gold);
+  transform: translateY(-5px);
+}
+
+.purpose-icon {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(229, 163, 46, 0.1);
+  color: var(--gold);
+  border-radius: 8px;
+  margin-bottom: 25px;
+}
+
+.purpose-card > span {
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.purpose-card h3 {
+  font-size: 21px;
+  margin: 15px 0;
+}
+
+.purpose-card p {
+  color: var(--gray);
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+/* =====================================
+   CORE VALUES
+===================================== */
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  width: 100%;
+}
+
+.value-card {
+  position: relative;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 30px;
+  background: var(--card);
+  border: 1px solid #39301f;
+  border-radius: 10px;
+  transition: 0.3s ease;
+  overflow: hidden;
+}
+
+.value-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 35px;
+}
+
+.value-top span {
+  color: #8d8068;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.value-top svg {
+  color: var(--gold);
+}
+
+.value-card h3 {
+  color: var(--gold);
+  font-size: 21px;
+  font-weight: 800;
+  margin: 0 0 15px;
+  white-space: nowrap;
+}
+
+.value-card p {
+  color: var(--gray);
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0;
+  overflow-wrap: break-word;
+}
+
+.value-bottom {
+  width: 35px;
+  height: 3px;
+  background: var(--gold);
+  margin-top: 25px;
+}
+
+/* =====================================
+   CLUB IDENTITY
+===================================== */
+
+.identity-section {
+  background: #100f0c;
+}
+
+.identity-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 60px;
+}
+
+.identity-text h2 {
+  font-size: clamp(38px, 5vw, 62px);
+  line-height: 1.1;
+  margin: 0 0 25px;
+}
+
+.identity-text p {
+  max-width: 500px;
+  color: var(--gray);
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 30px;
+}
+
+.about-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--gold);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.identity-badge {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.identity-circle {
+  width: 340px;
+  height: 340px;
+  max-width: 100%;
+  border: 1px solid #725522;
+  border-radius: 50%;
+  background: #17140d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 18px;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+.identity-circle img {
+  width: 150px;
+  height: 150px;
+  max-width: 100%;
+  object-fit: contain;
+  display: block;
+  border-radius: 5px;
+}
+
+.identity-circle h3 {
+  color: var(--gold);
+  font-size: 20px;
+  letter-spacing: 4px;
+  margin: 0;
+}
+
+.identity-circle span {
+  color: var(--gray);
+  font-weight: 700;
+  letter-spacing: 5px;
+}
+
+/* =====================================
+   FINAL CTA
+===================================== */
+
+.about-cta {
+  padding: 90px 0;
+  text-align: center;
+  border-top: 1px solid #3b301e;
+}
+
+.about-cta h2 {
+  font-size: clamp(32px, 5vw, 55px);
+  margin: 0 0 15px;
+}
+
+.about-cta p {
+  color: var(--gray);
+  margin-bottom: 30px;
+  font-size: 15px;
+}
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 900px) {
+
+  .story-grid,
+  .identity-grid {
+    gap: 35px;
+  }
+
+  .story-image {
+    height: 380px;
+  }
+
+  .values-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 600px) {
+
+  .about-container {
+    width: calc(100% - 36px);
+  }
+
+  .about-hero {
+    min-height: 420px;
+    padding: 65px 0;
+  }
+
+  .about-hero h1 {
+    font-size: 43px;
+  }
+
+  .about-section {
+    padding: 65px 0;
+  }
+
+  .story-grid,
+  .identity-grid,
+  .purpose-grid,
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .story-grid {
+    gap: 35px;
+  }
+
+  .story-image {
+    height: 330px;
+  }
+
+  .story-content h2 {
+    font-size: 35px;
+  }
+
+  .purpose-card {
+    padding: 25px;
+  }
+
+  .value-card {
+    padding: 25px;
+  }
+
+  .value-card h3 {
+    font-size: 21px;
+  }
+
+  .identity-grid {
+    gap: 40px;
+  }
+
+  .identity-circle {
+    width: 290px;
+    height: 290px;
+  }
+
+  .identity-circle img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .about-cta {
+    padding: 65px 0;
+  }
+
+}
